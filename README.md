@@ -57,3 +57,7 @@ Welcome to my **March Mania 2025** Kaggle repository! This project focuses on pr
 
 ## 🚀 Run This Notebook on Kaggle  
 🔗 [Kaggle Notebook](https://github.com/RobinaMirbahar/March-Mania-2025---Kaggle-Competition/blob/main/march-mania-2025.ipynb)/)
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/March-Mania-2025---Kaggle-Competition/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
